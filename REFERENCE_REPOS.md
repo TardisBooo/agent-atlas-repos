@@ -2,19 +2,19 @@
 
 > **在线交互式图谱与源码阅读**：[https://atlas.viewatom.com](https://atlas.viewatom.com)
 
-本清单汇总 **Agent Atlas** 收录的 **53 个前沿开源 AI Agent 代码库**（覆盖 **803 条内置双语提示词**、**139 条交互式源码流程**、**1195 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
+本清单汇总 **Agent Atlas** 收录的 **57 个前沿开源 AI Agent 代码库**（覆盖 **811 条内置双语提示词**、**148 条交互式源码流程**、**1212 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
 
 ## 统计概览
 
 | 范式分类 | 收录仓库数 | 真实提示词数 | 交互式源码流程数 |
 | :--- | :---: | :---: | :---: |
-| Coding Agent & Runtime Harness | 17 | 340 | 48 |
-| Research Agent & Orchestration | 17 | 165 | 39 |
-| RAG & Knowledge Retrieval | 10 | 145 | 22 |
+| Coding Agent & Runtime Harness | 18 | 342 | 51 |
+| Research Agent & Orchestration | 19 | 169 | 43 |
+| RAG & Knowledge Retrieval | 11 | 147 | 24 |
 | Personal Agent & Long-Term Memory | 9 | 153 | 30 |
-| **合计** | **53** | **803** | **139** |
+| **合计** | **57** | **811** | **148** |
 
-## Coding Agent & Runtime Harness (17)
+## Coding Agent & Runtime Harness (18)
 
 终端编程代理、工具审批、上下文压缩、模型路由、结构化修复与评测运行器
 
@@ -37,8 +37,9 @@
 | **Qwen Code** | [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code) | Apache-2.0 | [`6bb3864`](https://github.com/QwenLM/qwen-code/tree/6bb38647a7372b080ad02d987a63b17b427a5e79) | 2 | 2 | SubagentManager 把 Markdown 配置读入子 Agent 定义。解析入口读出 YAML 元数据和正文里的系统提示，并处理格式错误。 |
 | **Goose** | [`aaif-goose/goose`](https://github.com/aaif-goose/goose) | Apache-2.0 | [`8256b9a`](https://github.com/aaif-goose/goose/tree/8256b9ac9ffae7d19ef1db1f57e37f84c44915bd) | 2 | 2 | 扩展层有工具描述结构，官方文档展示内置 Developer MCP 扩展。会话管理器提供单独保存压缩后对话的入口。 |
 | **Letta Code** | [`letta-ai/letta-code`](https://github.com/letta-ai/letta-code) | Apache-2.0 | [`c67a0d5`](https://github.com/letta-ai/letta-code/tree/c67a0d59263262a947b3dce3420b2c35b46bd829) | 2 | 2 | 终端客户端用 MDX 模板初始化 persona、human 记忆块。项目文档给出 MemFS 的 Git 跟踪入口。 |
+| **Vercel AI SDK** | [`vercel/ai`](https://github.com/vercel/ai) | MIT | [`8c87146`](https://github.com/vercel/ai/tree/8c871462b95f831a5ac79e86affc8fbdaef2df53) | 2 | 3 | 学习如何构建一个类型安全、支持多模型协议转换且具备自动化工具调用循环能力的 AI SDK 核心架构。 |
 
-## Research Agent & Orchestration (17)
+## Research Agent & Orchestration (19)
 
 深度研究、多智能体编排、浏览器操作与学术证据检索
 
@@ -61,8 +62,10 @@
 | **smolagents** | [`huggingface/smolagents`](https://github.com/huggingface/smolagents) | Apache-2.0 | [`a8e75ce`](https://github.com/huggingface/smolagents/tree/a8e75ce57f258368d527d20d9d42656ae090c974) | 2 | 2 | 同一库提供 ToolCallingAgent 和 CodeAgent 两个入口，后者把动作交给 Python 执行器。可以比较动作格式和执行边界。 |
 | **Browser Use** | [`browser-use/browser-use`](https://github.com/browser-use/browser-use) | MIT | [`94784c1`](https://github.com/browser-use/browser-use/tree/94784c1f7ecb6b0a5f565b7f9fba59e395b7e048) | 2 | 2 | 这一版本在持续运行的 Python REPL 中执行浏览器动作。框架在预算接近上限时安排只允许交付结果的一轮。 |
 | **DeerFlow 1.x** | [`bytedance/deer-flow`](https://github.com/bytedance/deer-flow) | MIT | [`2ab2876`](https://github.com/bytedance/deer-flow/tree/2ab28765803d4d9582aaa8f2f3355137d154e273) | 2 | 2 | 字节跳动保留的原版深度研究实现。读状态图的研究团队分流，以及报告节点怎样接收已有的研究结果。 |
+| **CrewAI** | [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | MIT | [`02b55fe`](https://github.com/crewAIInc/crewAI/tree/02b55fea7471c8f6f1efd3e9696ca29ddfab2313) | 2 | 2 | 学习如何通过角色扮演和协作智能来编排多个自主 AI Agent 以完成复杂任务。 |
+| **Agno** | [`agno-agi/agno`](https://github.com/agno-agi/agno) | Apache-2.0 | [`be03acb`](https://github.com/agno-agi/agno/tree/be03acbe3495b42d12b149a78039a569499a1487) | 2 | 2 | 学习如何构建具备自我管理能力、长对话记忆压缩以及沙盒化执行环境的 AI Agent 平台架构。 |
 
-## RAG & Knowledge Retrieval (10)
+## RAG & Knowledge Retrieval (11)
 
 混合检索、知识图谱 RAG、文档结构索引与严格引用溯源
 
@@ -78,6 +81,7 @@
 | **NVIDIA NeMo Retriever** | [`NVIDIA/NeMo-Retriever`](https://github.com/NVIDIA/NeMo-Retriever) | Apache-2.0 | [`6598679`](https://github.com/NVIDIA/NeMo-Retriever/tree/65986798b6c153e33da229d4c19db7a51146198b) | 17 | 2 | 用检索工具反复补充证据，再提取最终文档。可读调用稠密后端和解析最终结果的代码。 |
 | **PageIndex** | [`VectifyAI/PageIndex`](https://github.com/VectifyAI/PageIndex) | MIT | [`3aef432`](https://github.com/VectifyAI/PageIndex/tree/3aef432dcb1dd83a6c1bb87dc60212a8a7c46a90) | 3 | 2 | 按单篇文档构建目录树，用物理页码和页文本验证标题是否落在预期位置。 |
 | **LlamaIndex** | [`run-llama/llama_index`](https://github.com/run-llama/llama_index) | MIT | [`99d7433`](https://github.com/run-llama/llama_index/tree/99d7433f6f71888951379ccca9294e272442c832) | 2 | 2 | 从向量索引写入出发，跟到检索、节点后处理和回答合成。适合学习可替换的 RAG 接口。 |
+| **DSPy** | [`stanfordnlp/dspy`](https://github.com/stanfordnlp/dspy) | MIT | [`bba9445`](https://github.com/stanfordnlp/dspy/tree/bba944560b58d71684ee8a7e953ef4478c55c869) | 2 | 2 | 读者将学习 DSPy 框架中通过声明式签名、模块化组件与テレプロンプト优化器来以编程代替手工提示词的核心架构。 |
 
 ## Personal Agent & Long-Term Memory (9)
 
