@@ -2,17 +2,17 @@
 
 > **在线交互式图谱与源码阅读**：[https://atlas.viewatom.com](https://atlas.viewatom.com)
 
-本清单汇总 **Agent Atlas** 收录的 **57 个前沿开源 AI Agent 代码库**（覆盖 **811 条内置双语提示词**、**148 条交互式源码流程**、**1212 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
+本清单汇总 **Agent Atlas** 收录的 **57 个前沿开源 AI Agent 代码库**（覆盖 **811 条内置双语提示词**、**201 条交互式源码流程**、**1288 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
 
 ## 统计概览
 
 | 范式分类 | 收录仓库数 | 真实提示词数 | 交互式源码流程数 |
 | :--- | :---: | :---: | :---: |
-| Coding Agent & Runtime Harness | 18 | 342 | 51 |
-| Research Agent & Orchestration | 19 | 169 | 43 |
-| RAG & Knowledge Retrieval | 11 | 147 | 24 |
-| Personal Agent & Long-Term Memory | 9 | 153 | 30 |
-| **合计** | **57** | **811** | **148** |
+| Coding Agent & Runtime Harness | 18 | 342 | 69 |
+| Research Agent & Orchestration | 19 | 169 | 63 |
+| RAG & Knowledge Retrieval | 11 | 147 | 36 |
+| Personal Agent & Long-Term Memory | 9 | 153 | 33 |
+| **合计** | **57** | **811** | **201** |
 
 ## Coding Agent & Runtime Harness (18)
 
@@ -28,16 +28,16 @@
 | **Gemini CLI** | [`google-gemini/gemini-cli`](https://github.com/google-gemini/gemini-cli) | Apache-2.0 | [`08e9a20`](https://github.com/google-gemini/gemini-cli/tree/08e9a20f749aefcbda38622ac757899c3d6216e0) | 87 | 5 | 自动摘要此前失败时，压缩服务可以只做截断，避免反复请求模型生成摘要。检查点流程还可保存工作区快照和对话。 |
 | **Grok Build** | [`xai-org/grok-build`](https://github.com/xai-org/grok-build) | Apache-2.0 | [`2bdd1d6`](https://github.com/xai-org/grok-build/tree/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8) | 2 | 3 | xAI 的 Rust 编程 Agent。可对照交互模式、工具名单和两阶段上下文压缩。 |
 | **Kimi Code** | [`MoonshotAI/kimi-code`](https://github.com/MoonshotAI/kimi-code) | MIT | [`32b0ddc`](https://github.com/MoonshotAI/kimi-code/tree/32b0ddcab27ca98506baf87bcb8451e6ba44c25e) | 2 | 3 | 从 Agent profile 和压缩提示进入 TypeScript 核心，追踪提示排队和工具审批。 |
-| **Pydantic AI** | [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) | MIT | [`d5a04c6`](https://github.com/pydantic/pydantic-ai/tree/d5a04c67a79cad136c33a9514467f400c3cdb619) | 2 | 4 | 追踪 JSON Schema 输出如何校验、如何带着错误继续，以及模型怎样按请求步切换。 |
+| **Pydantic AI** | [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) | MIT | [`d5a04c6`](https://github.com/pydantic/pydantic-ai/tree/d5a04c67a79cad136c33a9514467f400c3cdb619) | 2 | 7 | 追踪 JSON Schema 输出如何校验、如何带着错误继续，以及模型怎样按请求步切换。 |
 | **vLLM Semantic Router** | [`vllm-project/semantic-router`](https://github.com/vllm-project/semantic-router) | Apache-2.0 | [`60fdc5b`](https://github.com/vllm-project/semantic-router/tree/60fdc5b400bc262a8fb4432882c0b94db14ea8c5) | 3 | 2 | 先根据请求信号匹配决策，再从决策允许的后端模型中选择。 |
 | **Inspect AI** | [`UKGovernmentBEIS/inspect_ai`](https://github.com/UKGovernmentBEIS/inspect_ai) | MIT | [`a1175d9`](https://github.com/UKGovernmentBEIS/inspect_ai/tree/a1175d932c8ddd95f5c59ba52f69edd6c079c354) | 3 | 3 | 从 Task 到 Solver、模型评分与重试日志，观察评测如何保留可复核的样本轨迹。 |
-| **Cline** | [`cline/cline`](https://github.com/cline/cline) | Apache-2.0 | [`34c104e`](https://github.com/cline/cline/tree/34c104e6fc49781cda4adcd73ffdccd8f029fef9) | 2 | 2 | SDK 的 AgentRuntime 把一轮模型输出的工具调用交给执行器。检查点使用独立 Git 仓库，界面区分还原文件、还原对话和两者一起还原。 |
-| **Aider** | [`Aider-AI/aider`](https://github.com/Aider-AI/aider) | Apache-2.0 | [`5dc9490`](https://github.com/Aider-AI/aider/tree/5dc9490bb35f9729ef2c95d00a19ccd30c26339c) | 2 | 2 | RepoMap 用符号和文件关系为仓库内容排序，再按 token 预算生成地图。 |
-| **SWE-agent** | [`SWE-agent/SWE-agent`](https://github.com/SWE-agent/SWE-agent) | MIT | [`3ea751c`](https://github.com/SWE-agent/SWE-agent/tree/3ea751c087f32b16e039a2233dd6eefecef325d5) | 2 | 2 | DefaultAgent 负责单步推进，命令交给任务环境执行。适合顺着接口查模型收到哪些工具观察结果。 |
-| **Qwen Code** | [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code) | Apache-2.0 | [`6bb3864`](https://github.com/QwenLM/qwen-code/tree/6bb38647a7372b080ad02d987a63b17b427a5e79) | 2 | 2 | SubagentManager 把 Markdown 配置读入子 Agent 定义。解析入口读出 YAML 元数据和正文里的系统提示，并处理格式错误。 |
-| **Goose** | [`aaif-goose/goose`](https://github.com/aaif-goose/goose) | Apache-2.0 | [`8256b9a`](https://github.com/aaif-goose/goose/tree/8256b9ac9ffae7d19ef1db1f57e37f84c44915bd) | 2 | 2 | 扩展层有工具描述结构，官方文档展示内置 Developer MCP 扩展。会话管理器提供单独保存压缩后对话的入口。 |
+| **Cline** | [`cline/cline`](https://github.com/cline/cline) | Apache-2.0 | [`34c104e`](https://github.com/cline/cline/tree/34c104e6fc49781cda4adcd73ffdccd8f029fef9) | 2 | 5 | SDK 的 AgentRuntime 把一轮模型输出的工具调用交给执行器。检查点使用独立 Git 仓库，界面区分还原文件、还原对话和两者一起还原。 |
+| **Aider** | [`Aider-AI/aider`](https://github.com/Aider-AI/aider) | Apache-2.0 | [`5dc9490`](https://github.com/Aider-AI/aider/tree/5dc9490bb35f9729ef2c95d00a19ccd30c26339c) | 2 | 5 | RepoMap 用符号和文件关系为仓库内容排序，再按 token 预算生成地图。 |
+| **SWE-agent** | [`SWE-agent/SWE-agent`](https://github.com/SWE-agent/SWE-agent) | MIT | [`3ea751c`](https://github.com/SWE-agent/SWE-agent/tree/3ea751c087f32b16e039a2233dd6eefecef325d5) | 2 | 5 | DefaultAgent 负责单步推进，命令交给任务环境执行。适合顺着接口查模型收到哪些工具观察结果。 |
+| **Qwen Code** | [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code) | Apache-2.0 | [`6bb3864`](https://github.com/QwenLM/qwen-code/tree/6bb38647a7372b080ad02d987a63b17b427a5e79) | 2 | 4 | SubagentManager 把 Markdown 配置读入子 Agent 定义。解析入口读出 YAML 元数据和正文里的系统提示，并处理格式错误。 |
+| **Goose** | [`aaif-goose/goose`](https://github.com/aaif-goose/goose) | Apache-2.0 | [`8256b9a`](https://github.com/aaif-goose/goose/tree/8256b9ac9ffae7d19ef1db1f57e37f84c44915bd) | 2 | 4 | 扩展层有工具描述结构，官方文档展示内置 Developer MCP 扩展。会话管理器提供单独保存压缩后对话的入口。 |
 | **Letta Code** | [`letta-ai/letta-code`](https://github.com/letta-ai/letta-code) | Apache-2.0 | [`c67a0d5`](https://github.com/letta-ai/letta-code/tree/c67a0d59263262a947b3dce3420b2c35b46bd829) | 2 | 2 | 终端客户端用 MDX 模板初始化 persona、human 记忆块。项目文档给出 MemFS 的 Git 跟踪入口。 |
-| **Vercel AI SDK** | [`vercel/ai`](https://github.com/vercel/ai) | MIT | [`8c87146`](https://github.com/vercel/ai/tree/8c871462b95f831a5ac79e86affc8fbdaef2df53) | 2 | 3 | 学习如何构建一个类型安全、支持多模型协议转换且具备自动化工具调用循环能力的 AI SDK 核心架构。 |
+| **Vercel AI SDK** | [`vercel/ai`](https://github.com/vercel/ai) | MIT | [`8c87146`](https://github.com/vercel/ai/tree/8c871462b95f831a5ac79e86affc8fbdaef2df53) | 2 | 5 | 学习如何构建一个类型安全、支持多模型协议转换且具备自动化工具调用循环能力的 AI SDK 核心架构。 |
 
 ## Research Agent & Orchestration (19)
 
@@ -56,14 +56,14 @@
 | **Grok Prompts** | [`xai-org/grok-prompts`](https://github.com/xai-org/grok-prompts) | AGPL-3.0 | [`a7c186f`](https://github.com/xai-org/grok-prompts/tree/a7c186f5ccac95875c0041aed60398f6ecb6d6c7) | 10 | 2 | 从 10 个公开资产对照聊天、X 问答和 API 前缀的提示契约。 |
 | **PaperQA** | [`Future-House/paper-qa`](https://github.com/Future-House/paper-qa) | Apache-2.0 | [`c692d0d`](https://github.com/Future-House/paper-qa/tree/c692d0dfeac4a0296599f7fe21a253a58b7ac12a) | 2 | 4 | 沿 PaperSearch、GatherEvidence、GenerateAnswer 追踪论文段落怎样进入带引用答案。 |
 | **Stagehand** | [`browserbase/stagehand`](https://github.com/browserbase/stagehand) | MIT | [`97ff3e1`](https://github.com/browserbase/stagehand/tree/97ff3e1189d3205bee10127fdde992f3313ef228) | 3 | 3 | 读取 v4 扩展服务如何观察页面、执行可重放动作并提取结构化结果。 |
-| **LangGraph** | [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | MIT | [`f961053`](https://github.com/langchain-ai/langgraph/tree/f96105368f9e9385d4c9e38bffaa457aba17f095) | 2 | 2 | 检查点接口提供状态写入和读取。用 interrupt() 暂停后，恢复会从该节点的开头重新执行，因此案例应检查中断前的外部写入是否可重复。 |
-| **OpenAI Agents SDK（Python）** | [`openai/openai-agents-python`](https://github.com/openai/openai-agents-python) | MIT | [`4e162c7`](https://github.com/openai/openai-agents-python/tree/4e162c79a4a951c6fc8b698d5c8279c1963c099b) | 2 | 2 | Handoff 把接手的 Agent 暴露为工具。Runner 在交接后用新 Agent 继续运行，追踪可记录交接双方。 |
-| **Google ADK（Python）** | [`google/adk-python`](https://github.com/google/adk-python) | Apache-2.0 | [`3e322e9`](https://github.com/google/adk-python/tree/3e322e9a988d6360508e7f6c9fa68983741bea23) | 2 | 2 | ParallelAgent 为子 Agent 建分支上下文，再把各分支产生的事件合并为一条输出流。 |
+| **LangGraph** | [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | MIT | [`f961053`](https://github.com/langchain-ai/langgraph/tree/f96105368f9e9385d4c9e38bffaa457aba17f095) | 2 | 5 | 检查点接口提供状态写入和读取。用 interrupt() 暂停后，恢复会从该节点的开头重新执行，因此案例应检查中断前的外部写入是否可重复。 |
+| **OpenAI Agents SDK（Python）** | [`openai/openai-agents-python`](https://github.com/openai/openai-agents-python) | MIT | [`4e162c7`](https://github.com/openai/openai-agents-python/tree/4e162c79a4a951c6fc8b698d5c8279c1963c099b) | 2 | 4 | Handoff 把接手的 Agent 暴露为工具。Runner 在交接后用新 Agent 继续运行，追踪可记录交接双方。 |
+| **Google ADK（Python）** | [`google/adk-python`](https://github.com/google/adk-python) | Apache-2.0 | [`3e322e9`](https://github.com/google/adk-python/tree/3e322e9a988d6360508e7f6c9fa68983741bea23) | 2 | 5 | ParallelAgent 为子 Agent 建分支上下文，再把各分支产生的事件合并为一条输出流。 |
 | **smolagents** | [`huggingface/smolagents`](https://github.com/huggingface/smolagents) | Apache-2.0 | [`a8e75ce`](https://github.com/huggingface/smolagents/tree/a8e75ce57f258368d527d20d9d42656ae090c974) | 2 | 2 | 同一库提供 ToolCallingAgent 和 CodeAgent 两个入口，后者把动作交给 Python 执行器。可以比较动作格式和执行边界。 |
-| **Browser Use** | [`browser-use/browser-use`](https://github.com/browser-use/browser-use) | MIT | [`94784c1`](https://github.com/browser-use/browser-use/tree/94784c1f7ecb6b0a5f565b7f9fba59e395b7e048) | 2 | 2 | 这一版本在持续运行的 Python REPL 中执行浏览器动作。框架在预算接近上限时安排只允许交付结果的一轮。 |
-| **DeerFlow 1.x** | [`bytedance/deer-flow`](https://github.com/bytedance/deer-flow) | MIT | [`2ab2876`](https://github.com/bytedance/deer-flow/tree/2ab28765803d4d9582aaa8f2f3355137d154e273) | 2 | 2 | 字节跳动保留的原版深度研究实现。读状态图的研究团队分流，以及报告节点怎样接收已有的研究结果。 |
-| **CrewAI** | [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | MIT | [`02b55fe`](https://github.com/crewAIInc/crewAI/tree/02b55fea7471c8f6f1efd3e9696ca29ddfab2313) | 2 | 2 | 学习如何通过角色扮演和协作智能来编排多个自主 AI Agent 以完成复杂任务。 |
-| **Agno** | [`agno-agi/agno`](https://github.com/agno-agi/agno) | Apache-2.0 | [`be03acb`](https://github.com/agno-agi/agno/tree/be03acbe3495b42d12b149a78039a569499a1487) | 2 | 2 | 学习如何构建具备自我管理能力、长对话记忆压缩以及沙盒化执行环境的 AI Agent 平台架构。 |
+| **Browser Use** | [`browser-use/browser-use`](https://github.com/browser-use/browser-use) | MIT | [`94784c1`](https://github.com/browser-use/browser-use/tree/94784c1f7ecb6b0a5f565b7f9fba59e395b7e048) | 2 | 5 | 这一版本在持续运行的 Python REPL 中执行浏览器动作。框架在预算接近上限时安排只允许交付结果的一轮。 |
+| **DeerFlow 1.x** | [`bytedance/deer-flow`](https://github.com/bytedance/deer-flow) | MIT | [`2ab2876`](https://github.com/bytedance/deer-flow/tree/2ab28765803d4d9582aaa8f2f3355137d154e273) | 2 | 5 | 字节跳动保留的原版深度研究实现。读状态图的研究团队分流，以及报告节点怎样接收已有的研究结果。 |
+| **CrewAI** | [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | MIT | [`02b55fe`](https://github.com/crewAIInc/crewAI/tree/02b55fea7471c8f6f1efd3e9696ca29ddfab2313) | 2 | 5 | 学习如何通过角色扮演和协作智能来编排多个自主 AI Agent 以完成复杂任务。 |
+| **Agno** | [`agno-agi/agno`](https://github.com/agno-agi/agno) | Apache-2.0 | [`be03acb`](https://github.com/agno-agi/agno/tree/be03acbe3495b42d12b149a78039a569499a1487) | 2 | 5 | 学习如何构建具备自我管理能力、长对话记忆压缩以及沙盒化执行环境的 AI Agent 平台架构。 |
 
 ## RAG & Knowledge Retrieval (11)
 
@@ -76,12 +76,12 @@
 | **GFM-RAG** | [`RManLuo/gfm-rag`](https://github.com/RManLuo/gfm-rag) | Apache-2.0 | [`b3e4321`](https://github.com/RManLuo/gfm-rag/tree/b3e43219c49929da505244df4f0ba54c0947e4c4) | 12 | 2 | 以图基础模型从查询找到相关文档。源码也提供把数据转成图索引的入口。 |
 | **LightRAG** | [`HKUDS/LightRAG`](https://github.com/HKUDS/LightRAG) | MIT | [`cf82ba9`](https://github.com/HKUDS/LightRAG/tree/cf82ba9f1e516c5c9ba95a6c5adfb60489e0ce59) | 19 | 2 | 香港大学数据科学团队的图增强检索实现。查询会在图检索和向量方案之间选择，并组装受预算约束的上下文。 |
 | **HippoRAG 2** | [`OSU-NLP-Group/HippoRAG`](https://github.com/OSU-NLP-Group/HippoRAG) | MIT | [`d5c8329`](https://github.com/OSU-NLP-Group/HippoRAG/tree/d5c8329422e0a0b834a15874545cb6a74b4f9b26) | 9 | 3 | 将文本和抽取的事实组织到图结构，随后以查询驱动召回并交给回答模块。 |
-| **Microsoft GraphRAG** | [`microsoft/graphrag`](https://github.com/microsoft/graphrag) | MIT | [`bc7c828`](https://github.com/microsoft/graphrag/tree/bc7c828d23f50f030f048eaf6d2b3ebe5e537958) | 33 | 2 | 微软的 GraphRAG 实现。索引通过工作流构建，查询按关注整个语料或局部实体选取不同的数据。 |
-| **RAGFlow** | [`infiniflow/ragflow`](https://github.com/infiniflow/ragflow) | Apache-2.0 | [`e650f0d`](https://github.com/infiniflow/ragflow/tree/e650f0d368b357b0b434b7838177435e3d217de3) | 37 | 3 | 在 v0.20.5 中追踪检索和重排，并查看文档解析怎样保留标题和表格等结构。 |
+| **Microsoft GraphRAG** | [`microsoft/graphrag`](https://github.com/microsoft/graphrag) | MIT | [`bc7c828`](https://github.com/microsoft/graphrag/tree/bc7c828d23f50f030f048eaf6d2b3ebe5e537958) | 33 | 5 | 微软的 GraphRAG 实现。索引通过工作流构建，查询按关注整个语料或局部实体选取不同的数据。 |
+| **RAGFlow** | [`infiniflow/ragflow`](https://github.com/infiniflow/ragflow) | Apache-2.0 | [`e650f0d`](https://github.com/infiniflow/ragflow/tree/e650f0d368b357b0b434b7838177435e3d217de3) | 37 | 6 | 在 v0.20.5 中追踪检索和重排，并查看文档解析怎样保留标题和表格等结构。 |
 | **NVIDIA NeMo Retriever** | [`NVIDIA/NeMo-Retriever`](https://github.com/NVIDIA/NeMo-Retriever) | Apache-2.0 | [`6598679`](https://github.com/NVIDIA/NeMo-Retriever/tree/65986798b6c153e33da229d4c19db7a51146198b) | 17 | 2 | 用检索工具反复补充证据，再提取最终文档。可读调用稠密后端和解析最终结果的代码。 |
 | **PageIndex** | [`VectifyAI/PageIndex`](https://github.com/VectifyAI/PageIndex) | MIT | [`3aef432`](https://github.com/VectifyAI/PageIndex/tree/3aef432dcb1dd83a6c1bb87dc60212a8a7c46a90) | 3 | 2 | 按单篇文档构建目录树，用物理页码和页文本验证标题是否落在预期位置。 |
-| **LlamaIndex** | [`run-llama/llama_index`](https://github.com/run-llama/llama_index) | MIT | [`99d7433`](https://github.com/run-llama/llama_index/tree/99d7433f6f71888951379ccca9294e272442c832) | 2 | 2 | 从向量索引写入出发，跟到检索、节点后处理和回答合成。适合学习可替换的 RAG 接口。 |
-| **DSPy** | [`stanfordnlp/dspy`](https://github.com/stanfordnlp/dspy) | MIT | [`bba9445`](https://github.com/stanfordnlp/dspy/tree/bba944560b58d71684ee8a7e953ef4478c55c869) | 2 | 2 | 读者将学习 DSPy 框架中通过声明式签名、模块化组件与テレプロンプト优化器来以编程代替手工提示词的核心架构。 |
+| **LlamaIndex** | [`run-llama/llama_index`](https://github.com/run-llama/llama_index) | MIT | [`99d7433`](https://github.com/run-llama/llama_index/tree/99d7433f6f71888951379ccca9294e272442c832) | 2 | 5 | 从向量索引写入出发，跟到检索、节点后处理和回答合成。适合学习可替换的 RAG 接口。 |
+| **DSPy** | [`stanfordnlp/dspy`](https://github.com/stanfordnlp/dspy) | MIT | [`bba9445`](https://github.com/stanfordnlp/dspy/tree/bba944560b58d71684ee8a7e953ef4478c55c869) | 2 | 5 | 读者将学习 DSPy 框架中通过声明式签名、模块化组件与テレプロンプト优化器来以编程代替手工提示词的核心架构。 |
 
 ## Personal Agent & Long-Term Memory (9)
 
@@ -96,7 +96,7 @@
 | **IronClaw** | [`nearai/ironclaw`](https://github.com/nearai/ironclaw) | MIT / Apache-2.0 | [`b0b999d`](https://github.com/nearai/ironclaw/tree/b0b999d96781516ee05e6ba961d6f3ead900da96) | 41 | 2 | 可自托管的 Rust 个人助理。当前导读可查看运行和恢复的契约及计划任务输出。 |
 | **ZeroClaw** | [`zeroclaw-labs/zeroclaw`](https://github.com/zeroclaw-labs/zeroclaw) | MIT / Apache-2.0 | [`7c76152`](https://github.com/zeroclaw-labs/zeroclaw/tree/7c76152742ad7919a955234cb9d9616fe9639449) | 19 | 3 | 单二进制个人 Agent 运行时。可读渠道句柄的装配入口和按段构造系统提示的契约。 |
 | **OpenViking** | [`volcengine/OpenViking`](https://github.com/volcengine/OpenViking) | AGPL-3.0 | [`326d2d5`](https://github.com/volcengine/OpenViking/tree/326d2d54b4b7e56fb0a5deb6b26116b1d96c8aa7) | 3 | 3 | 比较会话如何形成工作记忆、规划检索意图，并在目录作用域内召回和重排证据。 |
-| **Mem0** | [`mem0ai/mem0`](https://github.com/mem0ai/mem0) | Apache-2.0 | [`a330119`](https://github.com/mem0ai/mem0/tree/a330119bda245ad05bf1d5e6779fc588b5f19443) | 2 | 2 | 提取可持久化事实，再按实体范围和条件检索记忆。可分别跟踪写入和召回。 |
+| **Mem0** | [`mem0ai/mem0`](https://github.com/mem0ai/mem0) | Apache-2.0 | [`a330119`](https://github.com/mem0ai/mem0/tree/a330119bda245ad05bf1d5e6779fc588b5f19443) | 2 | 5 | 提取可持久化事实，再按实体范围和条件检索记忆。可分别跟踪写入和召回。 |
 | **Graphiti** | [`getzep/graphiti`](https://github.com/getzep/graphiti) | Apache-2.0 | [`38eef1e`](https://github.com/getzep/graphiti/tree/38eef1eb9f9e993effc9801d64cb73aaf9d3cbbd) | 2 | 2 | 以事件为入口构筑时间知识图谱，再从多个检索通道召回实体和关系。 |
 
 ## 8 大生产运行期机制（Harness & Runtime）
