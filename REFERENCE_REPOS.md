@@ -2,17 +2,17 @@
 
 > **在线交互式图谱与源码阅读**：[https://atlas.viewatom.com](https://atlas.viewatom.com)
 
-本清单汇总 **Agent Atlas** 收录的 **59 个前沿开源 AI Agent 代码库**（覆盖 **817 条内置双语提示词**、**206 条交互式源码流程**、**1299 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
+本清单汇总 **Agent Atlas** 收录的 **59 个前沿开源 AI Agent 代码库**（覆盖 **817 条内置双语提示词**、**212 条交互式源码流程**、**1305 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
 
 ## 统计概览
 
 | 范式分类 | 收录仓库数 | 真实提示词数 | 交互式源码流程数 |
 | :--- | :---: | :---: | :---: |
-| Coding Agent & Runtime Harness | 18 | 342 | 69 |
+| Coding Agent & Runtime Harness | 18 | 342 | 72 |
 | Research Agent & Orchestration | 21 | 175 | 68 |
 | RAG & Knowledge Retrieval | 11 | 147 | 36 |
-| Personal Agent & Long-Term Memory | 9 | 153 | 33 |
-| **合计** | **59** | **817** | **206** |
+| Personal Agent & Long-Term Memory | 9 | 153 | 36 |
+| **合计** | **59** | **817** | **212** |
 
 ## Coding Agent & Runtime Harness (18)
 
@@ -21,7 +21,7 @@
 | 项目 | GitHub 仓库 | 开源协议 | 固定 Commit | 提示词 | 源码流程 | 核心定位 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
 | **Pi** | [`earendil-works/pi`](https://github.com/earendil-works/pi) | MIT | [`2e4deff`](https://github.com/earendil-works/pi/tree/2e4deff6b3b8e2317bd59b8f8ba96ac5f9b47f13) | 22 | 5 | runLoop 处理工具调用并推进下一轮。压缩先确定要摘要的消息和第一条保留原文的记录。会话文档给出分支格式。 |
-| **OpenAI Codex CLI** | [`openai/codex`](https://github.com/openai/codex) | Apache-2.0 | [`9f3cb25`](https://github.com/openai/codex/tree/9f3cb259535c72de6960cc837ac705a780c62995) | 84 | 3 | run_turn 负责一轮运行的编排，agents_md_paths 发现项目指令。工具协调器处理审批并选择沙箱，压缩模块构建替换历史。 |
+| **OpenAI Codex CLI** | [`openai/codex`](https://github.com/openai/codex) | Apache-2.0 | [`9f3cb25`](https://github.com/openai/codex/tree/9f3cb259535c72de6960cc837ac705a780c62995) | 84 | 6 | run_turn 负责一轮运行的编排，agents_md_paths 发现项目指令。工具协调器处理审批并选择沙箱，压缩模块构建替换历史。 |
 | **OpenCode** | [`anomalyco/opencode`](https://github.com/anomalyco/opencode) | MIT | [`d06f869`](https://github.com/anomalyco/opencode/tree/d06f869560b894e23400d88d1afa765cb04381d6) | 38 | 4 | evaluate 按动作和资源匹配规则。没有匹配时返回 ask，多资源判定中 deny 优先。权限服务处理审批请求和用户回复。摘要压缩路径可以保留一段原文历史。 |
 | **mini-SWE-agent** | [`SWE-agent/mini-swe-agent`](https://github.com/SWE-agent/mini-swe-agent) | MIT | [`04d809c`](https://github.com/SWE-agent/mini-swe-agent/tree/04d809ceab9df28f9adaed044884180159172930) | 23 | 2 | SWE-bench 的开源运行框架。读模型请求、环境执行结果和循环结束条件。 |
 | **OpenHands Agent SDK** | [`OpenHands/software-agent-sdk`](https://github.com/OpenHands/software-agent-sdk) | MIT | [`5f1430e`](https://github.com/OpenHands/software-agent-sdk/tree/5f1430ebbec30747efe0d0e5e041fb7be36d782e) | 62 | 2 | 本地会话循环调用 agent.step。会话状态可在磁盘或内存中保存，并创建同一存储上的 EventLog。 |
@@ -99,7 +99,7 @@
 | **ZeroClaw** | [`zeroclaw-labs/zeroclaw`](https://github.com/zeroclaw-labs/zeroclaw) | MIT / Apache-2.0 | [`7c76152`](https://github.com/zeroclaw-labs/zeroclaw/tree/7c76152742ad7919a955234cb9d9616fe9639449) | 19 | 3 | 单二进制个人 Agent 运行时。可读渠道句柄的装配入口和按段构造系统提示的契约。 |
 | **OpenViking** | [`volcengine/OpenViking`](https://github.com/volcengine/OpenViking) | AGPL-3.0 | [`326d2d5`](https://github.com/volcengine/OpenViking/tree/326d2d54b4b7e56fb0a5deb6b26116b1d96c8aa7) | 3 | 3 | 比较会话如何形成工作记忆、规划检索意图，并在目录作用域内召回和重排证据。 |
 | **Mem0** | [`mem0ai/mem0`](https://github.com/mem0ai/mem0) | Apache-2.0 | [`a330119`](https://github.com/mem0ai/mem0/tree/a330119bda245ad05bf1d5e6779fc588b5f19443) | 2 | 5 | 提取可持久化事实，再按实体范围和条件检索记忆。可分别跟踪写入和召回。 |
-| **Graphiti** | [`getzep/graphiti`](https://github.com/getzep/graphiti) | Apache-2.0 | [`38eef1e`](https://github.com/getzep/graphiti/tree/38eef1eb9f9e993effc9801d64cb73aaf9d3cbbd) | 2 | 2 | 以事件为入口构筑时间知识图谱，再从多个检索通道召回实体和关系。 |
+| **Graphiti** | [`getzep/graphiti`](https://github.com/getzep/graphiti) | Apache-2.0 | [`38eef1e`](https://github.com/getzep/graphiti/tree/38eef1eb9f9e993effc9801d64cb73aaf9d3cbbd) | 2 | 5 | 以事件为入口构筑时间知识图谱，再从多个检索通道召回实体和关系。 |
 
 ## 8 大生产运行期机制（Harness & Runtime）
 
