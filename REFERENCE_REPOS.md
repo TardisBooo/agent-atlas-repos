@@ -2,17 +2,17 @@
 
 > **在线交互式图谱与源码阅读**：[https://atlas.viewatom.com](https://atlas.viewatom.com)
 
-本清单汇总 **Agent Atlas** 收录的 **57 个前沿开源 AI Agent 代码库**（覆盖 **811 条内置双语提示词**、**201 条交互式源码流程**、**1288 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
+本清单汇总 **Agent Atlas** 收录的 **59 个前沿开源 AI Agent 代码库**（覆盖 **817 条内置双语提示词**、**206 条交互式源码流程**、**1299 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
 
 ## 统计概览
 
 | 范式分类 | 收录仓库数 | 真实提示词数 | 交互式源码流程数 |
 | :--- | :---: | :---: | :---: |
 | Coding Agent & Runtime Harness | 18 | 342 | 69 |
-| Research Agent & Orchestration | 19 | 169 | 63 |
+| Research Agent & Orchestration | 21 | 175 | 68 |
 | RAG & Knowledge Retrieval | 11 | 147 | 36 |
 | Personal Agent & Long-Term Memory | 9 | 153 | 33 |
-| **合计** | **57** | **811** | **201** |
+| **合计** | **59** | **817** | **206** |
 
 ## Coding Agent & Runtime Harness (18)
 
@@ -39,7 +39,7 @@
 | **Letta Code** | [`letta-ai/letta-code`](https://github.com/letta-ai/letta-code) | Apache-2.0 | [`c67a0d5`](https://github.com/letta-ai/letta-code/tree/c67a0d59263262a947b3dce3420b2c35b46bd829) | 2 | 2 | 终端客户端用 MDX 模板初始化 persona、human 记忆块。项目文档给出 MemFS 的 Git 跟踪入口。 |
 | **Vercel AI SDK** | [`vercel/ai`](https://github.com/vercel/ai) | MIT | [`8c87146`](https://github.com/vercel/ai/tree/8c871462b95f831a5ac79e86affc8fbdaef2df53) | 2 | 5 | 学习如何构建一个类型安全、支持多模型协议转换且具备自动化工具调用循环能力的 AI SDK 核心架构。 |
 
-## Research Agent & Orchestration (19)
+## Research Agent & Orchestration (21)
 
 深度研究、多智能体编排、浏览器操作与学术证据检索
 
@@ -64,6 +64,8 @@
 | **DeerFlow 1.x** | [`bytedance/deer-flow`](https://github.com/bytedance/deer-flow) | MIT | [`2ab2876`](https://github.com/bytedance/deer-flow/tree/2ab28765803d4d9582aaa8f2f3355137d154e273) | 2 | 5 | 字节跳动保留的原版深度研究实现。读状态图的研究团队分流，以及报告节点怎样接收已有的研究结果。 |
 | **CrewAI** | [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | MIT | [`02b55fe`](https://github.com/crewAIInc/crewAI/tree/02b55fea7471c8f6f1efd3e9696ca29ddfab2313) | 2 | 5 | 学习如何通过角色扮演和协作智能来编排多个自主 AI Agent 以完成复杂任务。 |
 | **Agno** | [`agno-agi/agno`](https://github.com/agno-agi/agno) | Apache-2.0 | [`be03acb`](https://github.com/agno-agi/agno/tree/be03acbe3495b42d12b149a78039a569499a1487) | 2 | 5 | 学习如何构建具备自我管理能力、长对话记忆压缩以及沙盒化执行环境的 AI Agent 平台架构。 |
+| **AutoGen** | [`microsoft/autogen`](https://github.com/microsoft/autogen) | CC-BY-4.0 | [`8390985`](https://github.com/microsoft/autogen/tree/8390985108cb1e3881f5f7297765758d8ad2540c) | 3 | 2 | AutoGen 是一个用于构建多智能体对话系统的开源框架，支持复杂的任务规划与工具调用编排。 |
+| **CAMEL** | [`camel-ai/camel`](https://github.com/camel-ai/camel) | Apache-2.0 | [`89b2949`](https://github.com/camel-ai/camel/tree/89b2949770be30ab523122555eef1079933d3c48) | 3 | 3 | CAMEL 是一个领先的多智能体框架，旨在探索智能体缩放定律，提供从任务分解、劳动力协作到浏览器自动化的完整生态。 |
 
 ## RAG & Knowledge Retrieval (11)
 
