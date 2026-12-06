@@ -2,19 +2,19 @@
 
 > **在线交互式图谱与源码阅读**：[https://atlas.viewatom.com](https://atlas.viewatom.com)
 
-本清单汇总 **Agent Atlas** 收录的 **59 个前沿开源 AI Agent 代码库**（覆盖 **817 条内置双语提示词**、**212 条交互式源码流程**、**1305 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
+本清单汇总 **Agent Atlas** 收录的 **60 个前沿开源 AI Agent 代码库**（覆盖 **820 条内置双语提示词**、**215 条交互式源码流程**、**1311 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
 
 ## 统计概览
 
 | 范式分类 | 收录仓库数 | 真实提示词数 | 交互式源码流程数 |
 | :--- | :---: | :---: | :---: |
-| Coding Agent & Runtime Harness | 18 | 342 | 72 |
+| Coding Agent & Runtime Harness | 19 | 345 | 75 |
 | Research Agent & Orchestration | 21 | 175 | 68 |
 | RAG & Knowledge Retrieval | 11 | 147 | 36 |
 | Personal Agent & Long-Term Memory | 9 | 153 | 36 |
-| **合计** | **59** | **817** | **212** |
+| **合计** | **60** | **820** | **215** |
 
-## Coding Agent & Runtime Harness (18)
+## Coding Agent & Runtime Harness (19)
 
 终端编程代理、工具审批、上下文压缩、模型路由、结构化修复与评测运行器
 
@@ -38,6 +38,7 @@
 | **Goose** | [`aaif-goose/goose`](https://github.com/aaif-goose/goose) | Apache-2.0 | [`8256b9a`](https://github.com/aaif-goose/goose/tree/8256b9ac9ffae7d19ef1db1f57e37f84c44915bd) | 2 | 4 | 扩展层有工具描述结构，官方文档展示内置 Developer MCP 扩展。会话管理器提供单独保存压缩后对话的入口。 |
 | **Letta Code** | [`letta-ai/letta-code`](https://github.com/letta-ai/letta-code) | Apache-2.0 | [`c67a0d5`](https://github.com/letta-ai/letta-code/tree/c67a0d59263262a947b3dce3420b2c35b46bd829) | 2 | 2 | 终端客户端用 MDX 模板初始化 persona、human 记忆块。项目文档给出 MemFS 的 Git 跟踪入口。 |
 | **Vercel AI SDK** | [`vercel/ai`](https://github.com/vercel/ai) | MIT | [`8c87146`](https://github.com/vercel/ai/tree/8c871462b95f831a5ac79e86affc8fbdaef2df53) | 2 | 5 | 学习如何构建一个类型安全、支持多模型协议转换且具备自动化工具调用循环能力的 AI SDK 核心架构。 |
+| **MetaGPT** | [`FoundationAgents/MetaGPT`](https://github.com/FoundationAgents/MetaGPT) | MIT | [`11cdf46`](https://github.com/FoundationAgents/MetaGPT/tree/11cdf466d042aece04fc6cfd13b28e1a70341b1f) | 3 | 3 | MetaGPT 是一个多智能体协作框架，通过模拟软件公司的角色分工与标准作业程序（SOP），将复杂需求转化为结构化工作流。 |
 
 ## Research Agent & Orchestration (21)
 
