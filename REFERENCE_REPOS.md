@@ -2,17 +2,17 @@
 
 > **在线交互式图谱与源码阅读**：[https://atlas.viewatom.com](https://atlas.viewatom.com)
 
-本清单汇总 **Agent Atlas** 收录的 **60 个前沿开源 AI Agent 代码库**（覆盖 **820 条内置双语提示词**、**215 条交互式源码流程**、**1311 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
+本清单汇总 **Agent Atlas** 收录的 **60 个前沿开源 AI Agent 代码库**（覆盖 **820 条内置双语提示词**、**220 条交互式源码流程**、**1316 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
 
 ## 统计概览
 
 | 范式分类 | 收录仓库数 | 真实提示词数 | 交互式源码流程数 |
 | :--- | :---: | :---: | :---: |
-| Coding Agent & Runtime Harness | 19 | 345 | 75 |
-| Research Agent & Orchestration | 21 | 175 | 68 |
+| Coding Agent & Runtime Harness | 19 | 345 | 78 |
+| Research Agent & Orchestration | 21 | 175 | 70 |
 | RAG & Knowledge Retrieval | 11 | 147 | 36 |
 | Personal Agent & Long-Term Memory | 9 | 153 | 36 |
-| **合计** | **60** | **820** | **215** |
+| **合计** | **60** | **820** | **220** |
 
 ## Coding Agent & Runtime Harness (19)
 
@@ -26,7 +26,7 @@
 | **mini-SWE-agent** | [`SWE-agent/mini-swe-agent`](https://github.com/SWE-agent/mini-swe-agent) | MIT | [`04d809c`](https://github.com/SWE-agent/mini-swe-agent/tree/04d809ceab9df28f9adaed044884180159172930) | 23 | 2 | SWE-bench 的开源运行框架。读模型请求、环境执行结果和循环结束条件。 |
 | **OpenHands Agent SDK** | [`OpenHands/software-agent-sdk`](https://github.com/OpenHands/software-agent-sdk) | MIT | [`5f1430e`](https://github.com/OpenHands/software-agent-sdk/tree/5f1430ebbec30747efe0d0e5e041fb7be36d782e) | 62 | 2 | 本地会话循环调用 agent.step。会话状态可在磁盘或内存中保存，并创建同一存储上的 EventLog。 |
 | **Gemini CLI** | [`google-gemini/gemini-cli`](https://github.com/google-gemini/gemini-cli) | Apache-2.0 | [`08e9a20`](https://github.com/google-gemini/gemini-cli/tree/08e9a20f749aefcbda38622ac757899c3d6216e0) | 87 | 5 | 自动摘要此前失败时，压缩服务可以只做截断，避免反复请求模型生成摘要。检查点流程还可保存工作区快照和对话。 |
-| **Grok Build** | [`xai-org/grok-build`](https://github.com/xai-org/grok-build) | Apache-2.0 | [`2bdd1d6`](https://github.com/xai-org/grok-build/tree/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8) | 2 | 3 | xAI 的 Rust 编程 Agent。可对照交互模式、工具名单和两阶段上下文压缩。 |
+| **Grok Build** | [`xai-org/grok-build`](https://github.com/xai-org/grok-build) | Apache-2.0 | [`2bdd1d6`](https://github.com/xai-org/grok-build/tree/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8) | 2 | 6 | xAI 的 Rust 编程 Agent。可对照交互模式、工具名单和两阶段上下文压缩。 |
 | **Kimi Code** | [`MoonshotAI/kimi-code`](https://github.com/MoonshotAI/kimi-code) | MIT | [`32b0ddc`](https://github.com/MoonshotAI/kimi-code/tree/32b0ddcab27ca98506baf87bcb8451e6ba44c25e) | 2 | 3 | 从 Agent profile 和压缩提示进入 TypeScript 核心，追踪提示排队和工具审批。 |
 | **Pydantic AI** | [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) | MIT | [`d5a04c6`](https://github.com/pydantic/pydantic-ai/tree/d5a04c67a79cad136c33a9514467f400c3cdb619) | 2 | 7 | 追踪 JSON Schema 输出如何校验、如何带着错误继续，以及模型怎样按请求步切换。 |
 | **vLLM Semantic Router** | [`vllm-project/semantic-router`](https://github.com/vllm-project/semantic-router) | Apache-2.0 | [`60fdc5b`](https://github.com/vllm-project/semantic-router/tree/60fdc5b400bc262a8fb4432882c0b94db14ea8c5) | 3 | 2 | 先根据请求信号匹配决策，再从决策允许的后端模型中选择。 |
@@ -60,7 +60,7 @@
 | **LangGraph** | [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | MIT | [`f961053`](https://github.com/langchain-ai/langgraph/tree/f96105368f9e9385d4c9e38bffaa457aba17f095) | 2 | 5 | 检查点接口提供状态写入和读取。用 interrupt() 暂停后，恢复会从该节点的开头重新执行，因此案例应检查中断前的外部写入是否可重复。 |
 | **OpenAI Agents SDK（Python）** | [`openai/openai-agents-python`](https://github.com/openai/openai-agents-python) | MIT | [`4e162c7`](https://github.com/openai/openai-agents-python/tree/4e162c79a4a951c6fc8b698d5c8279c1963c099b) | 2 | 4 | Handoff 把接手的 Agent 暴露为工具。Runner 在交接后用新 Agent 继续运行，追踪可记录交接双方。 |
 | **Google ADK（Python）** | [`google/adk-python`](https://github.com/google/adk-python) | Apache-2.0 | [`3e322e9`](https://github.com/google/adk-python/tree/3e322e9a988d6360508e7f6c9fa68983741bea23) | 2 | 5 | ParallelAgent 为子 Agent 建分支上下文，再把各分支产生的事件合并为一条输出流。 |
-| **smolagents** | [`huggingface/smolagents`](https://github.com/huggingface/smolagents) | Apache-2.0 | [`a8e75ce`](https://github.com/huggingface/smolagents/tree/a8e75ce57f258368d527d20d9d42656ae090c974) | 2 | 2 | 同一库提供 ToolCallingAgent 和 CodeAgent 两个入口，后者把动作交给 Python 执行器。可以比较动作格式和执行边界。 |
+| **smolagents** | [`huggingface/smolagents`](https://github.com/huggingface/smolagents) | Apache-2.0 | [`a8e75ce`](https://github.com/huggingface/smolagents/tree/a8e75ce57f258368d527d20d9d42656ae090c974) | 2 | 4 | 同一库提供 ToolCallingAgent 和 CodeAgent 两个入口，后者把动作交给 Python 执行器。可以比较动作格式和执行边界。 |
 | **Browser Use** | [`browser-use/browser-use`](https://github.com/browser-use/browser-use) | MIT | [`94784c1`](https://github.com/browser-use/browser-use/tree/94784c1f7ecb6b0a5f565b7f9fba59e395b7e048) | 2 | 5 | 这一版本在持续运行的 Python REPL 中执行浏览器动作。框架在预算接近上限时安排只允许交付结果的一轮。 |
 | **DeerFlow 1.x** | [`bytedance/deer-flow`](https://github.com/bytedance/deer-flow) | MIT | [`2ab2876`](https://github.com/bytedance/deer-flow/tree/2ab28765803d4d9582aaa8f2f3355137d154e273) | 2 | 5 | 字节跳动保留的原版深度研究实现。读状态图的研究团队分流，以及报告节点怎样接收已有的研究结果。 |
 | **CrewAI** | [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | MIT | [`02b55fe`](https://github.com/crewAIInc/crewAI/tree/02b55fea7471c8f6f1efd3e9696ca29ddfab2313) | 2 | 5 | 学习如何通过角色扮演和协作智能来编排多个自主 AI Agent 以完成复杂任务。 |
