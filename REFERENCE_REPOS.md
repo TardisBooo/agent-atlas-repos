@@ -2,7 +2,7 @@
 
 > **在线交互式图谱与源码阅读**：[https://atlas.viewatom.com](https://atlas.viewatom.com)
 
-本清单汇总 **Agent Atlas** 收录的 **60 个前沿开源 AI Agent 代码库**（覆盖 **820 条内置双语提示词**、**220 条交互式源码流程**、**1316 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
+本清单汇总 **Agent Atlas** 收录的 **61 个前沿开源 AI Agent 代码库**（覆盖 **823 条内置双语提示词**、**222 条交互式源码流程**、**1321 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
 
 ## 统计概览
 
@@ -11,8 +11,8 @@
 | Coding Agent & Runtime Harness | 19 | 345 | 78 |
 | Research Agent & Orchestration | 21 | 175 | 70 |
 | RAG & Knowledge Retrieval | 11 | 147 | 36 |
-| Personal Agent & Long-Term Memory | 9 | 153 | 36 |
-| **合计** | **60** | **820** | **220** |
+| Personal Agent & Long-Term Memory | 10 | 156 | 38 |
+| **合计** | **61** | **823** | **222** |
 
 ## Coding Agent & Runtime Harness (19)
 
@@ -86,7 +86,7 @@
 | **LlamaIndex** | [`run-llama/llama_index`](https://github.com/run-llama/llama_index) | MIT | [`99d7433`](https://github.com/run-llama/llama_index/tree/99d7433f6f71888951379ccca9294e272442c832) | 2 | 5 | 从向量索引写入出发，跟到检索、节点后处理和回答合成。适合学习可替换的 RAG 接口。 |
 | **DSPy** | [`stanfordnlp/dspy`](https://github.com/stanfordnlp/dspy) | MIT | [`bba9445`](https://github.com/stanfordnlp/dspy/tree/bba944560b58d71684ee8a7e953ef4478c55c869) | 2 | 5 | 读者将学习 DSPy 框架中通过声明式签名、模块化组件与テレプロンプト优化器来以编程代替手工提示词的核心架构。 |
 
-## Personal Agent & Long-Term Memory (9)
+## Personal Agent & Long-Term Memory (10)
 
 常驻多渠道助理、持久记忆防火墙、心跳调度与外置上下文服务
 
@@ -101,6 +101,7 @@
 | **OpenViking** | [`volcengine/OpenViking`](https://github.com/volcengine/OpenViking) | AGPL-3.0 | [`326d2d5`](https://github.com/volcengine/OpenViking/tree/326d2d54b4b7e56fb0a5deb6b26116b1d96c8aa7) | 3 | 3 | 比较会话如何形成工作记忆、规划检索意图，并在目录作用域内召回和重排证据。 |
 | **Mem0** | [`mem0ai/mem0`](https://github.com/mem0ai/mem0) | Apache-2.0 | [`a330119`](https://github.com/mem0ai/mem0/tree/a330119bda245ad05bf1d5e6779fc588b5f19443) | 2 | 5 | 提取可持久化事实，再按实体范围和条件检索记忆。可分别跟踪写入和召回。 |
 | **Graphiti** | [`getzep/graphiti`](https://github.com/getzep/graphiti) | Apache-2.0 | [`38eef1e`](https://github.com/getzep/graphiti/tree/38eef1eb9f9e993effc9801d64cb73aaf9d3cbbd) | 2 | 5 | 以事件为入口构筑时间知识图谱，再从多个检索通道召回实体和关系。 |
+| **UI-TARS Desktop** | [`bytedance/UI-TARS-desktop`](https://github.com/bytedance/UI-TARS-desktop) | Apache-2.0 | [`3ac2cb8`](https://github.com/bytedance/UI-TARS-desktop/tree/3ac2cb8d946d78d5ff92ad17b318eaafa18c178c) | 3 | 2 | UI-TARS 是一个开源的多模态桌面 AI Agent 框架，支持通过视觉理解进行 GUI 交互、自动化任务执行与多引擎搜索。 |
 
 ## 8 大生产运行期机制（Harness & Runtime）
 
