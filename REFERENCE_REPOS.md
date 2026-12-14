@@ -2,7 +2,7 @@
 
 > **在线交互式图谱与源码阅读**：[https://atlas.viewatom.com](https://atlas.viewatom.com)
 
-本清单汇总 **Agent Atlas** 收录的 **61 个前沿开源 AI Agent 代码库**（覆盖 **823 条内置双语提示词**、**227 条交互式源码流程**、**1326 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
+本清单汇总 **Agent Atlas** 收录的 **62 个前沿开源 AI Agent 代码库**（覆盖 **826 条内置双语提示词**、**229 条交互式源码流程**、**1331 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
 
 ## 统计概览
 
@@ -10,9 +10,9 @@
 | :--- | :---: | :---: | :---: |
 | Coding Agent & Runtime Harness | 19 | 345 | 83 |
 | Research Agent & Orchestration | 21 | 175 | 70 |
-| RAG & Knowledge Retrieval | 11 | 147 | 36 |
+| RAG & Knowledge Retrieval | 12 | 150 | 38 |
 | Personal Agent & Long-Term Memory | 10 | 156 | 38 |
-| **合计** | **61** | **823** | **227** |
+| **合计** | **62** | **826** | **229** |
 
 ## Coding Agent & Runtime Harness (19)
 
@@ -68,7 +68,7 @@
 | **AutoGen** | [`microsoft/autogen`](https://github.com/microsoft/autogen) | CC-BY-4.0 | [`8390985`](https://github.com/microsoft/autogen/tree/8390985108cb1e3881f5f7297765758d8ad2540c) | 3 | 2 | AutoGen 是一个用于构建多智能体对话系统的开源框架，支持复杂的任务规划与工具调用编排。 |
 | **CAMEL** | [`camel-ai/camel`](https://github.com/camel-ai/camel) | Apache-2.0 | [`89b2949`](https://github.com/camel-ai/camel/tree/89b2949770be30ab523122555eef1079933d3c48) | 3 | 3 | CAMEL 是一个领先的多智能体框架，旨在探索智能体缩放定律，提供从任务分解、劳动力协作到浏览器自动化的完整生态。 |
 
-## RAG & Knowledge Retrieval (11)
+## RAG & Knowledge Retrieval (12)
 
 混合检索、知识图谱 RAG、文档结构索引与严格引用溯源
 
@@ -85,6 +85,7 @@
 | **PageIndex** | [`VectifyAI/PageIndex`](https://github.com/VectifyAI/PageIndex) | MIT | [`3aef432`](https://github.com/VectifyAI/PageIndex/tree/3aef432dcb1dd83a6c1bb87dc60212a8a7c46a90) | 3 | 2 | 按单篇文档构建目录树，用物理页码和页文本验证标题是否落在预期位置。 |
 | **LlamaIndex** | [`run-llama/llama_index`](https://github.com/run-llama/llama_index) | MIT | [`99d7433`](https://github.com/run-llama/llama_index/tree/99d7433f6f71888951379ccca9294e272442c832) | 2 | 5 | 从向量索引写入出发，跟到检索、节点后处理和回答合成。适合学习可替换的 RAG 接口。 |
 | **DSPy** | [`stanfordnlp/dspy`](https://github.com/stanfordnlp/dspy) | MIT | [`bba9445`](https://github.com/stanfordnlp/dspy/tree/bba944560b58d71684ee8a7e953ef4478c55c869) | 2 | 5 | 读者将学习 DSPy 框架中通过声明式签名、模块化组件与テレプロンプト优化器来以编程代替手工提示词的核心架构。 |
+| **Dify** | [`langgenius/dify`](https://github.com/langgenius/dify) | MIT | [`e3f7da0`](https://github.com/langgenius/dify/tree/e3f7da09e621a7a526a4adecba8cc9a2124b783d) | 3 | 2 | Dify 是一个开源的 LLM 应用开发平台，提供了强大的工作流编排、RAG 检索增强生成以及模型与工具支持。该仓库包含完善的工作流生成器、节点配置提示词以及用于评估 LLM、检索和 Agent 执行轨迹的运行器组件。 |
 
 ## Personal Agent & Long-Term Memory (10)
 
