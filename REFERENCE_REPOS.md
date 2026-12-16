@@ -2,17 +2,17 @@
 
 > **在线交互式图谱与源码阅读**：[https://atlas.viewatom.com](https://atlas.viewatom.com)
 
-本清单汇总 **Agent Atlas** 收录的 **62 个前沿开源 AI Agent 代码库**（覆盖 **826 条内置双语提示词**、**229 条交互式源码流程**、**1331 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
+本清单汇总 **Agent Atlas** 收录的 **62 个前沿开源 AI Agent 代码库**（覆盖 **826 条内置双语提示词**、**234 条交互式源码流程**、**1336 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
 
 ## 统计概览
 
 | 范式分类 | 收录仓库数 | 真实提示词数 | 交互式源码流程数 |
 | :--- | :---: | :---: | :---: |
 | Coding Agent & Runtime Harness | 19 | 345 | 83 |
-| Research Agent & Orchestration | 21 | 175 | 70 |
+| Research Agent & Orchestration | 21 | 175 | 73 |
 | RAG & Knowledge Retrieval | 12 | 150 | 38 |
-| Personal Agent & Long-Term Memory | 10 | 156 | 38 |
-| **合计** | **62** | **826** | **229** |
+| Personal Agent & Long-Term Memory | 10 | 156 | 40 |
+| **合计** | **62** | **826** | **234** |
 
 ## Coding Agent & Runtime Harness (19)
 
@@ -56,7 +56,7 @@
 | **STORM** | [`stanford-oval/storm`](https://github.com/stanford-oval/storm) | MIT | [`fb951af`](https://github.com/stanford-oval/storm/tree/fb951af7744dab086e34962e9bc6fe878e145f83) | 28 | 2 | Stanford OVAL 的研究写作系统。多视角对话先收集资料，文章模块再按照大纲生成各节。 |
 | **Grok Prompts** | [`xai-org/grok-prompts`](https://github.com/xai-org/grok-prompts) | AGPL-3.0 | [`a7c186f`](https://github.com/xai-org/grok-prompts/tree/a7c186f5ccac95875c0041aed60398f6ecb6d6c7) | 10 | 2 | 从 10 个公开资产对照聊天、X 问答和 API 前缀的提示契约。 |
 | **PaperQA** | [`Future-House/paper-qa`](https://github.com/Future-House/paper-qa) | Apache-2.0 | [`c692d0d`](https://github.com/Future-House/paper-qa/tree/c692d0dfeac4a0296599f7fe21a253a58b7ac12a) | 2 | 4 | 沿 PaperSearch、GatherEvidence、GenerateAnswer 追踪论文段落怎样进入带引用答案。 |
-| **Stagehand** | [`browserbase/stagehand`](https://github.com/browserbase/stagehand) | MIT | [`97ff3e1`](https://github.com/browserbase/stagehand/tree/97ff3e1189d3205bee10127fdde992f3313ef228) | 3 | 3 | 读取 v4 扩展服务如何观察页面、执行可重放动作并提取结构化结果。 |
+| **Stagehand** | [`browserbase/stagehand`](https://github.com/browserbase/stagehand) | MIT | [`97ff3e1`](https://github.com/browserbase/stagehand/tree/97ff3e1189d3205bee10127fdde992f3313ef228) | 3 | 6 | 读取 v4 扩展服务如何观察页面、执行可重放动作并提取结构化结果。 |
 | **LangGraph** | [`langchain-ai/langgraph`](https://github.com/langchain-ai/langgraph) | MIT | [`f961053`](https://github.com/langchain-ai/langgraph/tree/f96105368f9e9385d4c9e38bffaa457aba17f095) | 2 | 5 | 检查点接口提供状态写入和读取。用 interrupt() 暂停后，恢复会从该节点的开头重新执行，因此案例应检查中断前的外部写入是否可重复。 |
 | **OpenAI Agents SDK（Python）** | [`openai/openai-agents-python`](https://github.com/openai/openai-agents-python) | MIT | [`4e162c7`](https://github.com/openai/openai-agents-python/tree/4e162c79a4a951c6fc8b698d5c8279c1963c099b) | 2 | 4 | Handoff 把接手的 Agent 暴露为工具。Runner 在交接后用新 Agent 继续运行，追踪可记录交接双方。 |
 | **Google ADK（Python）** | [`google/adk-python`](https://github.com/google/adk-python) | Apache-2.0 | [`3e322e9`](https://github.com/google/adk-python/tree/3e322e9a988d6360508e7f6c9fa68983741bea23) | 2 | 5 | ParallelAgent 为子 Agent 建分支上下文，再把各分支产生的事件合并为一条输出流。 |
@@ -99,7 +99,7 @@
 | **PicoClaw** | [`sipeed/picoclaw`](https://github.com/sipeed/picoclaw) | MIT | [`bbf6893`](https://github.com/sipeed/picoclaw/tree/bbf6893ca7afad27f1d00a0f5a45982a549c6ed6) | 16 | 2 | 轻量个人 Agent。可以从 Go 消息循环进入运行时，或读 ContextBuilder 如何组装提示段。 |
 | **IronClaw** | [`nearai/ironclaw`](https://github.com/nearai/ironclaw) | MIT / Apache-2.0 | [`b0b999d`](https://github.com/nearai/ironclaw/tree/b0b999d96781516ee05e6ba961d6f3ead900da96) | 41 | 2 | 可自托管的 Rust 个人助理。当前导读可查看运行和恢复的契约及计划任务输出。 |
 | **ZeroClaw** | [`zeroclaw-labs/zeroclaw`](https://github.com/zeroclaw-labs/zeroclaw) | MIT / Apache-2.0 | [`7c76152`](https://github.com/zeroclaw-labs/zeroclaw/tree/7c76152742ad7919a955234cb9d9616fe9639449) | 19 | 3 | 单二进制个人 Agent 运行时。可读渠道句柄的装配入口和按段构造系统提示的契约。 |
-| **OpenViking** | [`volcengine/OpenViking`](https://github.com/volcengine/OpenViking) | AGPL-3.0 | [`326d2d5`](https://github.com/volcengine/OpenViking/tree/326d2d54b4b7e56fb0a5deb6b26116b1d96c8aa7) | 3 | 3 | 比较会话如何形成工作记忆、规划检索意图，并在目录作用域内召回和重排证据。 |
+| **OpenViking** | [`volcengine/OpenViking`](https://github.com/volcengine/OpenViking) | AGPL-3.0 | [`326d2d5`](https://github.com/volcengine/OpenViking/tree/326d2d54b4b7e56fb0a5deb6b26116b1d96c8aa7) | 3 | 5 | 比较会话如何形成工作记忆、规划检索意图，并在目录作用域内召回和重排证据。 |
 | **Mem0** | [`mem0ai/mem0`](https://github.com/mem0ai/mem0) | Apache-2.0 | [`a330119`](https://github.com/mem0ai/mem0/tree/a330119bda245ad05bf1d5e6779fc588b5f19443) | 2 | 5 | 提取可持久化事实，再按实体范围和条件检索记忆。可分别跟踪写入和召回。 |
 | **Graphiti** | [`getzep/graphiti`](https://github.com/getzep/graphiti) | Apache-2.0 | [`38eef1e`](https://github.com/getzep/graphiti/tree/38eef1eb9f9e993effc9801d64cb73aaf9d3cbbd) | 2 | 5 | 以事件为入口构筑时间知识图谱，再从多个检索通道召回实体和关系。 |
 | **UI-TARS Desktop** | [`bytedance/UI-TARS-desktop`](https://github.com/bytedance/UI-TARS-desktop) | Apache-2.0 | [`3ac2cb8`](https://github.com/bytedance/UI-TARS-desktop/tree/3ac2cb8d946d78d5ff92ad17b318eaafa18c178c) | 3 | 2 | UI-TARS 是一个开源的多模态桌面 AI Agent 框架，支持通过视觉理解进行 GUI 交互、自动化任务执行与多引擎搜索。 |
