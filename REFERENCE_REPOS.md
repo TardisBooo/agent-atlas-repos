@@ -2,7 +2,7 @@
 
 > **在线交互式图谱与源码阅读**：[https://atlas.viewatom.com](https://atlas.viewatom.com)
 
-本清单汇总 **Agent Atlas** 收录的 **62 个前沿开源 AI Agent 代码库**（覆盖 **826 条内置双语提示词**、**234 条交互式源码流程**、**1336 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
+本清单汇总 **Agent Atlas** 收录的 **62 个前沿开源 AI Agent 代码库**（覆盖 **826 条内置双语提示词**、**240 条交互式源码流程**、**1342 份 SHA-256 校验离线快照**，以及 **569 道大厂高频面试工程追问**）。所有仓库均锁定可复核的 GitHub Commit SHA 与开源协议。
 
 ## 统计概览
 
@@ -10,9 +10,9 @@
 | :--- | :---: | :---: | :---: |
 | Coding Agent & Runtime Harness | 19 | 345 | 83 |
 | Research Agent & Orchestration | 21 | 175 | 73 |
-| RAG & Knowledge Retrieval | 12 | 150 | 38 |
+| RAG & Knowledge Retrieval | 12 | 150 | 44 |
 | Personal Agent & Long-Term Memory | 10 | 156 | 40 |
-| **合计** | **62** | **826** | **234** |
+| **合计** | **62** | **826** | **240** |
 
 ## Coding Agent & Runtime Harness (19)
 
@@ -83,8 +83,8 @@
 | **RAGFlow** | [`infiniflow/ragflow`](https://github.com/infiniflow/ragflow) | Apache-2.0 | [`e650f0d`](https://github.com/infiniflow/ragflow/tree/e650f0d368b357b0b434b7838177435e3d217de3) | 37 | 6 | 在 v0.20.5 中追踪检索和重排，并查看文档解析怎样保留标题和表格等结构。 |
 | **NVIDIA NeMo Retriever** | [`NVIDIA/NeMo-Retriever`](https://github.com/NVIDIA/NeMo-Retriever) | Apache-2.0 | [`6598679`](https://github.com/NVIDIA/NeMo-Retriever/tree/65986798b6c153e33da229d4c19db7a51146198b) | 17 | 2 | 用检索工具反复补充证据，再提取最终文档。可读调用稠密后端和解析最终结果的代码。 |
 | **PageIndex** | [`VectifyAI/PageIndex`](https://github.com/VectifyAI/PageIndex) | MIT | [`3aef432`](https://github.com/VectifyAI/PageIndex/tree/3aef432dcb1dd83a6c1bb87dc60212a8a7c46a90) | 3 | 2 | 按单篇文档构建目录树，用物理页码和页文本验证标题是否落在预期位置。 |
-| **LlamaIndex** | [`run-llama/llama_index`](https://github.com/run-llama/llama_index) | MIT | [`99d7433`](https://github.com/run-llama/llama_index/tree/99d7433f6f71888951379ccca9294e272442c832) | 2 | 5 | 从向量索引写入出发，跟到检索、节点后处理和回答合成。适合学习可替换的 RAG 接口。 |
-| **DSPy** | [`stanfordnlp/dspy`](https://github.com/stanfordnlp/dspy) | MIT | [`bba9445`](https://github.com/stanfordnlp/dspy/tree/bba944560b58d71684ee8a7e953ef4478c55c869) | 2 | 5 | 读者将学习 DSPy 框架中通过声明式签名、模块化组件与テレプロンプト优化器来以编程代替手工提示词的核心架构。 |
+| **LlamaIndex** | [`run-llama/llama_index`](https://github.com/run-llama/llama_index) | MIT | [`99d7433`](https://github.com/run-llama/llama_index/tree/99d7433f6f71888951379ccca9294e272442c832) | 2 | 8 | 从向量索引写入出发，跟到检索、节点后处理和回答合成。适合学习可替换的 RAG 接口。 |
+| **DSPy** | [`stanfordnlp/dspy`](https://github.com/stanfordnlp/dspy) | MIT | [`bba9445`](https://github.com/stanfordnlp/dspy/tree/bba944560b58d71684ee8a7e953ef4478c55c869) | 2 | 8 | 读者将学习 DSPy 框架中通过声明式签名、模块化组件与テレプロンプト优化器来以编程代替手工提示词的核心架构。 |
 | **Dify** | [`langgenius/dify`](https://github.com/langgenius/dify) | MIT | [`e3f7da0`](https://github.com/langgenius/dify/tree/e3f7da09e621a7a526a4adecba8cc9a2124b783d) | 3 | 2 | Dify 是一个开源的 LLM 应用开发平台，提供了强大的工作流编排、RAG 检索增强生成以及模型与工具支持。该仓库包含完善的工作流生成器、节点配置提示词以及用于评估 LLM、检索和 Agent 执行轨迹的运行器组件。 |
 
 ## Personal Agent & Long-Term Memory (10)
